@@ -22,7 +22,7 @@ const TotalHoras = document.getElementById("totalHoras");
 const CostoTotal = document.getElementById("costoTotal");
 const botonLimpiar = document.getElementById("limpiar");
 
-function obtenerDatosEquipo(tipo) {
+function obtenerDatosEquipo(tipo) { 
     if (tipo === "computador de escritorio") {
         return { nombreTipo: "Computador de escritorio", tarifa: 30000 };
     } else if (tipo === "portatil") {
@@ -70,7 +70,7 @@ function registrarSolicitud() {
     }
 
     if (horas <=0) {
-        Mensaje.textContent = "Ingrese una cantidad de horas válida (entero mayor a 0).";
+        Mensaje.textContent = "Ingrese una cantidad de horas válida (mayor a 0).";
         return;
     }
 
